@@ -262,7 +262,7 @@ static void render_overlays(void)
 {
     if (player.messagetics) {
         /* at the bottom, over the status bar: easier to see on the
-         * Cybiko's screen than at the top (r12freon) */
+         * Cybiko's screen than at the top (a tester's idea) */
         s16 w = (s16)(text_width(player.message) + 3);
         render_border_dirty();          /* the frame cleans it next time */
         fill_rect(0, VIEWH - 7, w, 7, 0);
@@ -582,7 +582,7 @@ static void play(int map)
             continue;
         }
         /* the hit flash: the screen inverted for 1/8 s when the player is
-         * hurt (r12freon's idea; the FSTN screen keeps a short one) */
+         * hurt (a tester's idea; the FSTN screen keeps a short one) */
         {
             u16 x;
             u8 changed, hud;

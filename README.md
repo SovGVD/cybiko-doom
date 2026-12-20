@@ -286,7 +286,7 @@ How the game uses them:
   copies CyOS's own.
 - The PC speaker pitch table is the one in Simon Howard's
   [Chocolate Doom](https://www.chocolate-doom.org/).
-- r12freon tested it on a real Cybiko Xtreme and found the key, card,
+- A tester with a real Cybiko Xtreme tested it and found the key, card,
   crash and texture problems, and suggested the controls, the hit flash,
   the message place, the speaker sounds and the face in the status bar.
 
